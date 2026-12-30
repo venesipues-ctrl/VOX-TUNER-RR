@@ -1,0 +1,20 @@
+VOX TUNER R.R. - PASOS
+
+1) En github.com crea un repositorio VACIO llamado VOX-TUNER-RR (sin README).
+2) Descomprime el ZIP. Necesitas Git instalado. Abre CMD dentro de la carpeta VOX-TUNER-RR y ejecuta:
+
+git init
+git add .
+git commit -m "VOX TUNER RR"
+git branch -M main
+git remote add origin https://github.com/venesipues-ctrl/VOX-TUNER-RR.git
+git push -u origin main
+
+3) En el repositorio abre la pestana Actions, espera el check verde y descarga el artefacto
+   VOX-TUNER-RR-VST3-Windows (al final de la pagina de la ejecucion).
+4) Copia la carpeta "VOX TUNER RR.vst3" en C:\Program Files\Common Files\VST3
+5) En FL Studio: Options > Manage plugins > Find installed plugins.
+
+USO: elige KEY y SCALE de la cancion. Ponlo primero en la cadena de la voz, con una sola voz
+(no coros ni pista mezclada). La salida es mono (igual en ambos canales).
+Tiene unos 40 ms de retardo: usalo para mezclar, no para monitorearte al cantar.
